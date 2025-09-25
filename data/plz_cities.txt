@@ -1,0 +1,14 @@
+10117  # Berlin-Mitte
+20095  # Hamburg-Altstadt
+80331  # München Zentrum
+50667  # Köln Altstadt-Nord
+60311  # Frankfurt a.M. Zentrum
+70173  # Stuttgart Mitte
+40213  # Düsseldorf Altstadt
+44135  # Dortmund Zentrum
+45127  # Essen Zentrum
+04109  # Leipzig Zentrum
+28195  # Bremen Mitte
+01067  # Dresden Altstadt
+30159  # Hannover Mitte
+90403  # Nürnberg Altstadt
